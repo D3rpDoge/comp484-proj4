@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #eeeeee;
+  background: #171717;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 28px;
+  border-bottom: 1px solid #383838;
+  background: #202020;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: normal;
+}
+
+button {
+  padding: 9px 15px;
+  border: 1px solid #777777;
+  border-radius: 3px;
+  color: #eeeeee;
+  background: #303030;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #444444;
+}
+
+.page-content {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+  width: min(1200px, 94%);
+  min-height: 650px;
+  margin: 24px auto;
+}
+
+.game-info {
+  padding: 20px;
+  border: 1px solid #383838;
+  background: #202020;
+}
+
+.stats {
+  border-bottom: 1px solid #383838;
+}
+
+.stats p {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 15px;
+  color: #aaaaaa;
+}
+
+.stats span,
+.high-score span {
+  color: #ffffff;
+}
+
+.message-box {
+  margin-top: 22px;
+  padding: 14px;
+  border-left: 4px solid #8c8c8c;
+  background: #292929;
+}
+
+.message-box.correct {
+  border-left-color: #45a36b;
+}
+
+.message-box.incorrect {
+  border-left-color: #d05b5b;
+}
+
+.message-box h2 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-weight: normal;
+}
+
+.message-box p,
+.instructions,
+.high-score {
+  color: #bbbbbb;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.message-box p {
+  margin: 0;
+}
+
+.instructions {
+  margin-top: 24px;
+}
+
+.high-score {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid #383838;
+}
+
+.map-section {
+  position: relative;
+  min-height: 650px;
+  border: 1px solid #383838;
+  background: #dddddd;
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+  min-height: 650px;
+}
+
+.loading-message {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  margin: 0;
+  padding: 8px 11px;
+  color: #222222;
+  background: #ffffff;
+}
+
+.loading-message.hidden {
+  display: none;
+}
+
+@media (max-width: 750px) {
+  .site-header {
+    padding: 16px;
+  }
+
+  .page-content {
+    display: block;
+    width: 94%;
+  }
+
+  .game-info {
+    margin-bottom: 20px;
+  }
+
+  .map-section,
+  #map {
+    min-height: 500px;
+  }
+}

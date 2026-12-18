@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSUN Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>CSUN Game</h1>
+    <button id="restartButton" type="button">Restart</button>
+  </header>
+
+  <main class="page-content">
+    <section class="game-info">
+      <div class="stats">
+        <p>Round: <span id="roundText">1 / 5</span></p>
+        <p>Score: <span id="scoreText">0</span></p>
+        <p>Time: <span id="timerText">00:00</span></p>
+      </div>
+
+      <div id="messageBox" class="message-box" role="status" aria-live="polite">
+        <h2 id="messageTitle">Find the location</h2>
+        <p id="messageText">
+          Double-click the map where you think the location is.
+        </p>
+      </div>
+
+      <p class="instructions">
+        Double-click the map to make your guess. Panning, zooming, and labels are disabled.
+      </p>
+
+      <p class="high-score">
+        Best score:
+        <span id="bestScoreText">0 / 5</span>
+        <br>
+        <span id="bestTimeText">No completed game</span>
+      </p>
+    </section>
+
+    <section class="map-section">
+      <div id="map" aria-label="CSUN location game map"></div>
+      <p id="loadingMessage" class="loading-message">Loading map...</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+
+  <script
+    async
+    defer
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDp6OpOBApRgFLldhbv7Kb1ejQ1J4lpgUc&libraries=geometry&callback=initMap">
+  </script>
+</body>
+</html>
